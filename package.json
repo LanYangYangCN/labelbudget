@@ -1,0 +1,41 @@
+{
+  "name": "labelbudget",
+  "version": "0.1.0",
+  "description": "有限标注预算下的策略选择 —— 下一次该比哪一对、还要多少标注、bootstrap 置信度到底值多少",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "labelbudget": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-docs-sync.mjs",
+    "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/bt.mjs && node --check src/design.mjs && node --check src/simulate.mjs && node --check src/stats.mjs"
+  },
+  "keywords": [
+    "bradley-terry",
+    "active-learning",
+    "label-budget",
+    "pairwise-comparison",
+    "llm-eval",
+    "prompt-selection",
+    "sample-efficiency",
+    "bootstrap",
+    "calibration",
+    "cli"
+  ],
+  "license": "MIT",
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
