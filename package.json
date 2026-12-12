@@ -12,6 +12,7 @@
   },
   "scripts": {
     "test": "node --test",
+    "check:readme": "node scripts/check-readme-commands.mjs",
     "demo": "node examples/demo.mjs",
     "sync": "node scripts/check-docs-sync.mjs",
     "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/bt.mjs && node --check src/design.mjs && node --check src/simulate.mjs && node --check src/stats.mjs"
